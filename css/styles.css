@@ -1,0 +1,185 @@
+
+
+html {
+    box-sizing:border-box;
+}
+
+*, *:before, *:after {
+    box-sizing:inherit;
+}
+
+img {
+    max-width: 100%;
+}
+
+footer {
+
+  
+}
+
+.quote{
+color: rgb(66, 22, 2);
+font-family: fantasy;
+font-size: 16pt;
+}
+
+body {
+  margin: 0 auto;
+  max-width: 56em;
+  padding: 1em 0;
+  background-color: rgb(13, 6, 1);
+  
+}
+
+main, aside, footer {
+  
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+}
+
+.main{
+  color: rgb(129, 64, 22);
+  background-color: rgb(65, 30, 8);
+  border: 10px solid rgb(129, 64, 22); ;
+}
+
+.container {
+  padding: 10px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  border: 10px solid rgb(76, 123, 112);
+  color:rgb(76, 123, 112);
+  background-color:  rgb(45, 76, 69);
+
+  text-decoration-line: none;
+  text-decoration-color: aqua;
+}
+
+.griditem {
+  padding: 10px;
+
+}
+
+.ourstory {
+  color: rgb(129, 64, 22);
+  background-color: rgb(65, 30, 8);
+  border: 10px solid rgb(129, 64, 22); ;
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+}
+
+.box{
+  margin: 10px;
+
+}
+
+.box2{
+ align-content: center;
+ text-align: center;
+ background-color: rgb(74, 29, 0);
+ color: rgb(239, 158, 97);
+ border: 10px solid rgb(239, 158, 97);
+
+}
+
+.contactcontainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 30px;
+  align-items: center;
+  text-align: center;
+  
+  
+}
+.contact2{
+align-items: center;
+text-align: center;
+background-color: rgb(45, 76, 69);
+
+
+}
+
+
+.contact {
+ 
+  padding: 20px;
+  color: rgb(76, 123, 112);
+  background-color:rgb(38, 52, 48);
+  border: 10px solid rgb(29, 44, 42) 
+  
+}
+
+.contacttitle {
+color:  rgb(45, 76, 69);}
+
+.Hours{
+
+  text-align: left;
+  align-items: center;
+  color: rgb(76, 123, 112);
+  background-color:rgb(38, 52, 48);
+  border: 10px solid rgb(29, 44, 42);
+  padding: 30px;
+  
+}
+
+.menulayout {
+  border: 2px solid black;
+  line-height: 50px;
+  
+  
+  
+}
+.small text{
+line-height: 5px
+}
+
+.pizzamenu{
+  border: 2px solid color;
+  margin: 0 -20px;
+padding: 50px;
+text-align: center;
+background-color: rgb(239, 158, 97);
+color: rgb(74, 29, 0);
+
+}
+
+.saladmenu{
+   margin: 0 -20px;
+text-align: center;
+background-color: rgb(76, 123, 112);
+color: rgb(38, 52, 48);
+padding: 50px;
+
+
+}
+
+.sandwichmenu{
+   margin: 0 -20px;
+padding: 50px;
+text-align: center;
+background-color: rgb(239, 158, 97);
+color: rgb(74, 29, 0);
+
+
+}
+
+.drinkmenu{
+   margin: 0 -20px;
+padding: 50px;
+text-align: left;
+background-color: rgb(76, 123, 112);
+color: rgb(38, 52, 48);
+}
+
+.appetizermenu{
+   margin: 0 -20px;
+padding: 50px;
+text-align: center;
+background-color: rgb(239, 158, 97);
+color: rgb(74, 29, 0);
+}
+
+
